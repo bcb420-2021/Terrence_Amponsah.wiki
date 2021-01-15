@@ -1,0 +1,10 @@
+<h1> BCB420 Wiki Page </h1>
+<h2> Terrence Amponsah </h2>
+
+<h2> Personal Info. </h2>
+* Name: Terrence Amponsah
+* Program: Bioinformatics and Computational Biology Specialist
+* Year: 3rd
+
+<h2> Journal Entries </h2>
+<a href="https://github.com/bcb420-2021/Terrence_Amponsah/wiki/Set-Up-Page">Initial Set-Up</a>
