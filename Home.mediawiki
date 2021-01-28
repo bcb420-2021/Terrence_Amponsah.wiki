@@ -5,6 +5,9 @@
 * Name: Terrence Amponsah
 * Program: Bioinformatics and Computational Biology Specialist
 * Year: 3rd
+* Email: terrence.amponsah@mail.utoronto.ca
 
 <h2> Journal Entries </h2>
 <a href="https://github.com/bcb420-2021/Terrence_Amponsah/wiki/Set-Up-Page">Initial Set-Up</a>
+
+{{CC-BY}}
